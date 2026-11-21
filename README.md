@@ -2,6 +2,8 @@
 
 # Hanzo Extract
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/extract&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/extract&ref=main&action=edit)
+
 [![Crates.io](https://img.shields.io/crates/v/hanzo-extract.svg)](https://crates.io/crates/hanzo-extract)
 [![Documentation](https://docs.rs/hanzo-extract/badge.svg)](https://docs.rs/hanzo-extract)
 [![CI](https://github.com/hanzoai/extract/actions/workflows/ci.yml/badge.svg)](https://github.com/hanzoai/extract/actions/workflows/ci.yml)
